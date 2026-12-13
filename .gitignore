@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+trigger_work/
+trigger_work_mockbucket/
